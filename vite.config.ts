@@ -20,5 +20,6 @@ export default defineConfig({
       },
     }),
   ],
-  test: { include: ['tests/**/*.test.ts'] },
+  // The listening tests analyze simulated audio, which can take over 5 seconds on a slow machine.
+  test: { include: ['tests/**/*.test.ts'], testTimeout: 30_000 },
 })
