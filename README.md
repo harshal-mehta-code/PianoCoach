@@ -22,6 +22,11 @@ npm run build    # type-check and build to dist/
 
 The microphone needs HTTPS or localhost.
 
+## Change it
+
+Ask Claude Code for the change you want. Changes merged to `main` go live automatically at
+https://pianocoach-orpin.vercel.app. `CLAUDE.md` has the steps and the rules for keeping saved progress safe.
+
 ## Where things are
 
 | Folder | What it does |
